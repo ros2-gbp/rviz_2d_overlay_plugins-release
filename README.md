@@ -1,3 +1,28 @@
+## rviz_2d_overlay_plugins (jazzy) - 1.4.3-1
+
+The packages in the `rviz_2d_overlay_plugins` repository were released into the `jazzy` distro by running `/tmp/.venv/bin/bloom-release --rosdistro jazzy rviz_2d_overlay_plugins` on `Wed, 09 Dec 2026 12:48:39 -0000`
+
+These packages were released:
+- `rviz_2d_overlay_msgs`
+- `rviz_2d_overlay_plugins`
+
+Version of package(s) in repository `rviz_2d_overlay_plugins`:
+
+- upstream repository: https://github.com/teamspatzenhirn/rviz_2d_overlay_plugins.git
+- release repository: https://github.com/ros2-gbp/rviz_2d_overlay_plugins-release.git
+- rosdistro version: `1.4.2-1`
+- old version: `1.4.2-1`
+- new version: `1.4.3-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## rviz_2d_overlay_plugins (rolling) - 1.4.2-1
 
 The packages in the `rviz_2d_overlay_plugins` repository were released into the `rolling` distro by running `/tmp/venv/bin/bloom-release --rosdistro rolling rviz_2d_overlay_plugins` on `Fri, 31 Jul 2026 11:17:25 -0000`
